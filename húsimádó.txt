@@ -1,0 +1,6 @@
+class: "all pizza"
+img: "assets/images/f3.png"
+alt: "Húsimádó pizza"
+kártya címe: "Húsimádó Pizza"
+Ismertető: "BBQ hús, sonka, szalámi, kolbász, szalonna úgy, hogy épphogy ne folyjon le a tésztáról :)"
+Ár: "$17"

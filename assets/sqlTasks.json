@@ -1,0 +1,37 @@
+[
+  {
+    "id": 10,
+    "description": "Adatbázis létrehozása",
+    "adminPage": false
+  },
+  {
+    "id": 12,
+    "description": "2500 forintos menütételek",
+    "adminPage": true
+  },
+  {
+    "id": 13,
+    "description": "Grill Pizza ár módosítás",
+    "adminPage": false
+  },
+  {
+    "id": 14,
+    "description": "Legtöbbet rendelő felhasználók",
+    "adminPage": true
+  },
+  {
+    "id": 15,
+    "description": "Új menütétel beszúrása",
+    "adminPage": false
+  },
+  {
+    "id": 16,
+    "description": "Balázs Flóra rendelései",
+    "adminPage": true
+  },
+  {
+    "id": 17,
+    "description": "Legtöbbet fizető felhasználó",
+    "adminPage": true
+  }
+]
